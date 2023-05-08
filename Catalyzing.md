@@ -15,3 +15,12 @@ Duties include:
 - PR is bad quality
 - Issue/PR is dup.
 - etc.
+
+# Catalyst Resources:
+
+- Anonhostpi's Trackers - A markdown resource used by Anonhostpi to organize GH Issues, PRs, and Discussions
+  - Repo (Easier to Contribute to):
+    - https://github.com/anonhostpi/AUTOGPT.TRACKERS
+  - Gist (Easier to Read):
+    - https://gist.github.com/anonhostpi/97d4bb3e9535c92b8173fae704b76264
+    - This Gist is automatically built and published from the Repo
