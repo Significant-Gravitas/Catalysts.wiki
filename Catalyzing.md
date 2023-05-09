@@ -18,7 +18,8 @@ Duties include:
 
 # Catalyst Resources:
 
-- Anonhostpi's Trackers - A markdown resource used by Anonhostpi to organize GH Issues, PRs, and Discussions
+## Anonhostpi's Resources
+- A markdown tracker resource used by anonhostpi to organize GH Issues, PRs, and Discussions
   - Repo (Easier to Contribute to):
     - https://github.com/anonhostpi/AUTOGPT.TRACKERS
   - Gist (Easier to Read):
