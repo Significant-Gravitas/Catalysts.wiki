@@ -17,7 +17,6 @@ Duties include:
 - etc.
 
 # Catalyst Resources:
-
 ## Anonhostpi's Resources
 - A markdown tracker resource used by anonhostpi to organize GH Issues, PRs, and Discussions
   - Repo (Easier to Contribute to):
