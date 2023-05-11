@@ -48,7 +48,9 @@ How to move forwards? How to involve?
 ### 3. Engaging in the re-arch
 
 - During this re-architecture phase we need senior devs.  
-- A lot of planning has already been done.  Read through the #re-arch channel first.   
+
+- A lot of planning has already been done.  Read through the #re-arch channel first. NOTE: click the 📌 -- the first pinned message switchboards to info-resources!
+
 - If you know what you're doing and feel the urge to accelerate our progress / improve our process:
     - _Please_ DM pi#8377 (you'll need to join the Discord first) and ask for a Contributor badge
         - say who you are (link your github etc.)
