@@ -20,7 +20,7 @@ Catalysts help:
 ## Anonhostpi's Resources
 - A markdown tracker resource used by anonhostpi to organize GH Issues, PRs, and Discussions
   - Repo (Easier to Contribute to):
-    - https://github.com/anonhostpi/AUTOGPT.TRACKERS
+    - https://github.com/Significant-Gravitas/Catalysts
   - Gist (Easier to Read):
     - https://gist.github.com/anonhostpi/97d4bb3e9535c92b8173fae704b76264
     - This Gist is automatically built and published from the Repo
